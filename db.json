@@ -1,0 +1,205 @@
+{
+  "users": [
+    {
+      "id": "6ad0",
+      "username": "Seemusuru Gnaneswar",
+      "email": "seemusurugnaneswar@gmail.com",
+      "password": "Gnane@123"
+    },
+    {
+      "id": "76b8",
+      "username": "Seemusuru Gnaneswar",
+      "email": "gnaneswar@gmail.com",
+      "password": "Gnane@123"
+    },
+    {
+      "id": "6973",
+      "username": "ram",
+      "email": "ram@gmail.com",
+      "password": "ganicosi@!23"
+    },
+    {
+      "id": "b14e",
+      "username": "ram",
+      "email": "ram@gmail.com",
+      "password": "ganicosi@!23"
+    },
+    {
+      "id": "9ac9",
+      "username": "ram",
+      "email": "ram@gmail.com",
+      "password": "ganicosi@!23"
+    },
+    {
+      "id": "153b",
+      "username": "ram",
+      "email": "ram@gmail.com",
+      "password": "ganicosi@!23"
+    },
+    {
+      "id": "b38f",
+      "username": "sam",
+      "email": "sam@gmail.com",
+      "password": "sam@123"
+    },
+    {
+      "id": "ca86",
+      "username": "sam",
+      "email": "sam@gmail.com",
+      "password": "sam@123"
+    },
+    {
+      "id": "5275",
+      "username": "sai",
+      "email": "sai@gmail.com",
+      "password": "sai@123"
+    },
+    {
+      "id": "0e06",
+      "username": "saikumar",
+      "email": "saikumar@gmail.com",
+      "password": "sai@123"
+    },
+    {
+      "id": "fd55",
+      "username": "ramu",
+      "email": "ramu@gmail.com",
+      "password": "ramu@123"
+    },
+    {
+      "id": "e0df",
+      "username": "gnane",
+      "email": "ganne@gmail.com",
+      "password": "wjfkf"
+    },
+    {
+      "id": "bd6f",
+      "username": "Gnane_123",
+      "email": "seemusurugnaneswartarak@gmail.com",
+      "password": "Gnane@234"
+    },
+    {
+      "id": "0553",
+      "username": "raju",
+      "email": "raju@gmail.com",
+      "password": "raju123"
+    },
+    {
+      "id": "f91f",
+      "username": "ramu",
+      "email": "ramuram@gmail.com",
+      "password": "ramu@123"
+    }
+  ],
+  "todos": [
+    {
+      "id": "894e",
+      "task": "learn ReactJs   ",
+      "isCompleted": false,
+      "date": "2/24/2026, 9:33:26 PM",
+      "user_id": null
+    },
+    {
+      "id": "7843",
+      "task": "learn ReactJs   ",
+      "isCompleted": false,
+      "date": "2/24/2026, 9:33:32 PM",
+      "user_id": null
+    },
+    {
+      "id": "de12",
+      "task": "learn ReactJs   ",
+      "isCompleted": false,
+      "date": "2/24/2026, 9:39:27 PM",
+      "user_id": null
+    },
+    {
+      "id": "514a",
+      "task": "learn java",
+      "isCompleted": false,
+      "date": "2/24/2026, 9:43:45 PM",
+      "user_id": null
+    },
+    {
+      "id": "5aeb",
+      "task": "learn java",
+      "isCompleted": false,
+      "date": "2/24/2026, 9:43:50 PM",
+      "user_id": null
+    },
+    {
+      "id": "a7f8",
+      "task": "learn html",
+      "isCompleted": true,
+      "date": "2/26/2026, 3:06:37 PM",
+      "user_id": "fd55"
+    },
+    {
+      "id": "ae20",
+      "task": "learn css",
+      "isCompleted": true,
+      "date": "2/26/2026, 3:51:25 PM",
+      "user_id": "fd55"
+    },
+    {
+      "id": "8541",
+      "task": "learn javascript",
+      "isCompleted": true,
+      "date": "2/26/2026, 3:51:33 PM",
+      "user_id": "fd55"
+    },
+    {
+      "id": "100b",
+      "task": "learn ReactJs",
+      "isCompleted": true,
+      "date": "2/26/2026, 3:51:43 PM",
+      "user_id": "fd55"
+    },
+    {
+      "id": "3b5b",
+      "task": "learn java",
+      "isCompleted": true,
+      "date": "2/26/2026, 3:51:51 PM",
+      "user_id": "fd55"
+    },
+    {
+      "id": "f67c",
+      "task": "learn MySQL ",
+      "isCompleted": true,
+      "date": "2/26/2026, 3:52:07 PM",
+      "user_id": "fd55"
+    },
+    {
+      "id": "25b4",
+      "isCompleted": true
+    },
+    {
+      "id": "97d9",
+      "task": "learn js",
+      "isCompleted": false,
+      "date": "2/26/2026, 6:03:02 PM",
+      "user_id": "b38f"
+    },
+    {
+      "id": "2398",
+      "task": "learn react.js",
+      "isCompleted": true,
+      "date": "2/26/2026, 6:03:09 PM",
+      "user_id": "b38f"
+    },
+    {
+      "id": "0a97",
+      "task": "learn java",
+      "isCompleted": true,
+      "date": "2/26/2026, 6:03:23 PM",
+      "user_id": "b38f"
+    },
+    {
+      "id": "caf7",
+      "task": "learn node.js",
+      "isCompleted": false,
+      "date": "2/27/2026, 7:49:15 PM",
+      "user_id": "b38f"
+    }
+  ]
+}
